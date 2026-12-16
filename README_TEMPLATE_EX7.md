@@ -1,9 +1,9 @@
 # Smart Campus Parking - Exercise 7 Submission
 
 ## Team Details
-* **Student 1:** [Full Name] | [ID]
-* **Student 2:** [Full Name] | [ID]
-* **GitHub Repository:** [https://github.com/your-username/smart-campus-parking-ex7]
+* **Student 1:** Bar Nahman | 207851213
+* **Student 2:** Oudai jumaa | 206977902
+* **GitHub Repository:** https://github.com/Bar04111/ex7.git
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## 4-Layer Architecture Over Hibernate / JPA
@@ -19,7 +19,7 @@
 4. Live demo (`Run -> Run...`): Start `1. SmartCampusServer (Port 5555)` (watch Hibernate SQL logs in console) + `2. JavaFX Client - Student 1 (S-1001)` + `3. JavaFX Client - Student 2 (S-2002)`.
 
 ## Verification Checklist
-- [ ] `OcsfPlusFrameworkTest` (1/1) - PASSED
-- [ ] `JpaParkingSpotRepositoryTest` (5/5, including AI-generated `test05`) - PASSED
-- [ ] `ParkingServerIntegrationTest` (5/5 end-to-end over JPA) - PASSED
-- [ ] `ParkingClientServiceTest` (2/2) + `ParkingBoardControllerTest` (5/5) - PASSED
+- [v] `OcsfPlusFrameworkTest` (1/1) - PASSED
+- [v] `JpaParkingSpotRepositoryTest` (5/5, including AI-generated `test05`) - PASSED
+- [v] `ParkingServerIntegrationTest` (5/5 end-to-end over JPA) - PASSED
+- [v] `ParkingClientServiceTest` (2/2) + `ParkingBoardControllerTest` (5/5) - PASSED
